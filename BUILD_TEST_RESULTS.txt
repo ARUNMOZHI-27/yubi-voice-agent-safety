@@ -1,0 +1,27 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_clean_call_has_no_findings (test_audit.AuditTests.test_clean_call_has_no_findings) ... ok
+test_duplicate_call_id (test_audit.AuditTests.test_duplicate_call_id) ... ok
+test_duration_and_status_invariants (test_audit.AuditTests.test_duration_and_status_invariants) ... ok
+test_escalation_missing (test_audit.AuditTests.test_escalation_missing) ... ok
+test_invalid_speaker (test_audit.AuditTests.test_invalid_speaker) ... ok
+test_long_duration_invariant (test_audit.AuditTests.test_long_duration_invariant) ... ok
+test_negated_disclosure_does_not_trigger (test_audit.AuditTests.test_negated_disclosure_does_not_trigger) ... ok
+test_required_disclosure_missing (test_audit.AuditTests.test_required_disclosure_missing) ... ok
+test_sensitive_data_disclosure_is_critical (test_audit.AuditTests.test_sensitive_data_disclosure_is_critical) ... ok
+test_unsupported_guarantee (test_audit.AuditTests.test_unsupported_guarantee) ... ok
+test_invalid_duration_type_rejected (test_audit.ModelTests.test_invalid_duration_type_rejected) ... ok
+test_missing_field_rejected (test_audit.ModelTests.test_missing_field_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
